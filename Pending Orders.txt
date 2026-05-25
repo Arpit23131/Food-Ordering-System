@@ -1,0 +1,4 @@
+Display Format : Name of Item -> Quantity -> Price -> Any Request -> delivery address -> total price -> customer type -> Order Status
+
+Soda     3     15     no     hostel     45 Rs     VIP     Order Received
+Dosa     5     30     no     hostel     150 Rs     VIP     Order Received

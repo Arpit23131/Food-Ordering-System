@@ -1,0 +1,120 @@
+ID : 1( Customer )
+      User ID : customer@iiitd.ac.in
+      Password : customer
+
+ID : 2( Staff Member )
+      User ID : staff@iiitd.ac.in
+      Password : staff
+
+ID : 1( Customer )
+      User ID : customer@iiitd.ac.in
+      Password : customer
+
+ID : 2( Staff Member )
+      User ID : staff@iiitd.ac.in
+      Password : staff
+
+ID : 1( Customer )
+      User ID : customer@iiitd.ac.in
+      Password : customer
+
+ID : 2( Staff Member )
+      User ID : staff@iiitd.ac.in
+      Password : staff
+
+ID : 1( Customer )
+      User ID : customer@iiitd.ac.in
+      Password : customer
+
+ID : 2( Staff Member )
+      User ID : staff@iiitd.ac.in
+      Password : staff
+
+ID : 1( Customer )
+      User ID : customer@iiitd.ac.in
+      Password : customer
+
+ID : 2( Staff Member )
+      User ID : staff@iiitd.ac.in
+      Password : staff
+
+ID : 1( Customer )
+      User ID : customer@iiitd.ac.in
+      Password : customer
+
+ID : 2( Staff Member )
+      User ID : staff@iiitd.ac.in
+      Password : staff
+
+ID : 1( Customer )
+      User ID : customer@iiitd.ac.in
+      Password : customer
+
+ID : 1( Staff Member )
+      User ID : staff@iiitd.ac.in
+      Password : staff
+
+ID : 1( Staff Member )
+      User ID : staff@iiitd.ac.in
+      Password : staff
+
+ID : 1( Staff Member )
+      User ID : staff@iit
+      Password : staff
+
+ID : 1( Customer )
+      User ID : customer
+      Password : s
+
+ID : 2( Staff Member )
+      User ID : staf
+      Password : staff
+
+ID : 1( Staff Member )
+      User ID : staff
+      Password : staff
+
+ID : 1( Customer )
+      User ID : customer@iiitd.ac.in
+      Password : customer
+
+ID : 2( Staff Member )
+      User ID : staff@iiitd.ac.in
+      Password : staff
+
+ID : 1( Staff Member )
+      User ID : sta
+      Password : a
+
+ID : 1( Staff Member )
+      User ID : sta
+      Password : a
+
+ID : 2( Customer )
+      User ID : a
+      Password : a
+
+ID : 3( Staff Member )
+      User ID : s
+      Password : s
+
+ID : 1( Staff Member )
+      User ID : arpit
+      Password : ar
+
+ID : 1( Staff Member )
+      User ID : staff@iiitd.ac.in
+      Password : staff
+
+ID : 1( Customer )
+      User ID : customer@iiitd.ac.in
+      Password : customer
+
+ID : 1( Customer )
+      User ID : customer@iiitd.ac.in
+      Password : customer
+
+ID : 2( Staff Member )
+      User ID : staff@iiitd.ac.in
+      Password : staff
+

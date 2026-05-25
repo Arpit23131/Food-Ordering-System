@@ -1,0 +1,54 @@
+User ID : arpit , Item : Maggie , Quantity : 2 , Price : 20
+User ID : arpit , Item : Milk , Quantity : 4 , Price : 20 Rs
+User ID : arpit , Item : Soda , Quantity : 5 , Price : 15 Rs
+User ID : arpit , Item : Milk , Quantity : 4 , Price : 20 Rs
+User ID : arpit , Item : Soda , Quantity : 5 , Price : 15 Rs
+User ID : arpit , Item : Maggie , Quantity : 3 , Price : 20 Rs
+User ID : arpit , Item : Soda , Quantity : 5 , Price : 15 Rs
+User ID : arpit , Item : Maggie , Quantity : 5 , Price : 20 Rs
+User ID : arpit , Item : Maggie , Quantity : 3 , Price : 20 Rs
+
+User ID : arpit , Item : Milk , Quantity : 4 , Price : 20 Rs
+
+User ID : arpit , Item : Maggie , Quantity : 4 , Price : 20 Rs
+
+User ID : aaaa , Item : Maggie , Quantity : 3 , Price : 20 Rs
+
+User ID : customer@iiitd.ac.in , Item : Milk , Quantity : 3 , Price : 20 Rs
+
+User ID : customer@iiitd.ac.in , Item : Maggie , Quantity : 3 , Price : 20 Rs
+
+User ID : customer@iiitd.ac.in , Item : Milk , Quantity : 4 , Price : 20 Rs
+
+User ID : customer@iiitd.ac.in , Item : Rajma Rice , Quantity : 3 , Price : 35 Rs
+
+User ID : customer@iiitd.ac.in , Item : Milk , Quantity : 5 , Price : 20 Rs
+
+User ID : customer@iiitd.ac.in , Item : Soda , Quantity : 5 , Price : 15 Rs
+
+User ID : customer@iiitd.ac.in , Item : Milk , Quantity : 3 , Price : 20 Rs
+
+User ID : customer@iiitd.ac.in , Item : Maggie , Quantity : 5 , Price : 20 Rs
+
+User ID : customer@iiitd.ac.in , Item : Maggie , Quantity : 6 , Price : 20 Rs
+
+User ID : customer@iiitd.ac.in , Item : Maggie , Quantity : 4 , Price : 20 Rs
+
+User ID : customer@iiitd.ac.in , Item : Maggie , Quantity : 7 , Price : 20 Rs
+
+User ID : customer@iiitd.ac.in , Item : Rajma Rice , Quantity : 5 , Price : 35 Rs
+
+User ID : customer@iiitd.ac.in , Item : Maggie , Quantity : 3 , Price : 20 Rs
+
+User ID : customer@iiitd.ac.in , Item : Milk , Quantity : 5 , Price : 20 Rs
+
+User ID : customer@iiitd.ac.in , Item : Rajma Rice , Quantity : 3 , Price : 35 Rs
+
+User ID : customer@iiitd.ac.in , Item : Milk , Quantity : 5 , Price : 20 Rs
+
+User ID : customer@iiitd.ac.in , Item : Maggie , Quantity : 3 , Price : 20 Rs
+
+User ID : customer@iiitd.ac.in , Item : Soda , Quantity : 3 , Price : 15 Rs
+
+User ID : customer@iiitd.ac.in , Item : Dosa , Quantity : 5 , Price : 30 Rs
+

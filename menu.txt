@@ -1,0 +1,10 @@
+Display Format : ID -> Name of Item -> Price -> Category -> Availability Status
+Item ID : 1     Item Name : Maggie     Price: 20     Category : snacks     Availability Status : available
+Item ID : 2     Item Name : Special Thali     Price: 65     Category : Meal     Availability Status : Out of stock
+Item ID : 3     Item Name : Soda     Price: 15     Category : beverages     Availability Status : available
+Item ID : 4     Item Name : Rajma Rice     Price: 35     Category : Meal     Availability Status : available
+Item ID : 5     Item Name : Orange Juice     Price: 25     Category : beverages     Availability Status : Out of stock
+Item ID : 6     Item Name : Samosa     Price: 15     Category : snacks     Availability Status : available
+Item ID : 7     Item Name : Dosa     Price: 30     Category : Meal     Availability Status : available
+Item ID : 8     Item Name : Milk     Price: 20     Category : beverages     Availability Status : available
+Item ID : 9     Item Name : Veg Roll     Price: 20     Category : snacks     Availability Status : Out of stock
